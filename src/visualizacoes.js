@@ -14,6 +14,7 @@ export const visualizacoes = [
     id: 'streamgraph_raca_docentes_preta_amarela_indigena',
     titulo: 'Docentes pretos, amarelos e indígenas',
   },
+  { tipo: 'streamgraph', id: 'streamgraph_raca_alunos_brasil', titulo: 'Alunos por raça/cor (Brasil)' },
 
   { tipo: 'sankey', id: 'sankey_situacao_alunos', titulo: 'Situação dos alunos por perfil' },
   { tipo: 'sankey', id: 'sankey_situacao_alunos_cores', titulo: 'Situação dos alunos por perfil (colorido)' },
